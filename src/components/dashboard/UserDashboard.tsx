@@ -230,6 +230,42 @@ export const UserDashboard: React.FC<UserDashboardProps> = ({
         </div>
       </div>
 
+      {/* Chrome Extension Download */}
+      <div className="p-5 rounded-xl border border-cyan-800/50 bg-gradient-to-r from-slate-900 to-cyan-950/30 shadow-lg">
+        <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+          <div>
+            <h2 className="text-sm font-bold text-white flex items-center gap-2">
+              <ShieldCheck className="w-5 h-5 text-cyan-400" />
+              PhishGuard Chrome Extension
+            </h2>
+            <p className="text-xs text-slate-400 mt-1">
+              Scan website URLs and detect suspicious phishing patterns directly from Chrome.
+            </p>
+          </div>
+
+          <a
+            href="https://github.com/itammana16-ship-it/PhishGuard-Chrome-Extension/archive/refs/heads/main.zip"
+            className="py-2.5 px-4 rounded-xl bg-gradient-to-r from-cyan-600 to-blue-600 hover:from-cyan-500 hover:to-blue-500 text-white text-xs font-semibold shadow-lg transition-all flex items-center justify-center gap-2 shrink-0"
+          >
+            <Download className="w-4 h-4" />
+            Install PhishGuard Extension
+          </a>
+        </div>
+
+        <div className="mt-4 pt-3 border-t border-slate-700/70">
+          <h3 className="text-xs font-semibold text-cyan-300 mb-2">
+            Installation Guide
+          </h3>
+          <ol className="text-[11px] text-slate-400 space-y-1 list-decimal list-inside">
+            <li>Download and extract the ZIP file.</li>
+            <li>Open chrome://extensions in Google Chrome.</li>
+            <li>Turn ON Developer Mode.</li>
+            <li>Click Load unpacked.</li>
+            <li>Select the extracted PhishGuard-Chrome-Extension-main folder containing manifest.json.</li>
+          </ol>
+        </div>
+      </div>
+
       {/* Recent Scans Table */}
       <div className="p-5 rounded-xl border border-slate-800 bg-[var(--theme-card)] shadow-lg space-y-4">
         <div className="flex items-center justify-between">

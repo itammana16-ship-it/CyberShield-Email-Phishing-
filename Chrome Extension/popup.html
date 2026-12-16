@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>PhishGuard Scanner</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="logo">PG</div>
+      <div>
+        <h1>PhishGuard</h1>
+        <p>Cyber Security & Threat Detection</p>
+      </div>
+    </header>
+
+    <section class="scanner">
+      <h2>Email & Message Scanner</h2>
+      <p class="description">Scan an opened Gmail message or selected text using Candidate SVM.</p>
+
+      <button id="scanEmailBtn">Scan Opened Gmail Email</button>
+      <p id="emailStatus" class="status">Open an email in Gmail to scan it.</p>
+
+      <div id="emailResult" class="result hidden">
+        <div id="emailVerdict" class="verdict">RESULT</div>
+        <div class="score-grid">
+          <div class="score-card">
+            <span>Model</span>
+            <strong id="emailModel">-</strong>
+          </div>
+          <div class="score-card">
+            <span>Decision Score</span>
+            <strong id="emailScore">-</strong>
+          </div>
+        </div>
+        <p class="description" id="emailDetails"></p>
+      </div>
+    </section>
+
+    <section class="scanner">
+      <h2>Website Security Scanner</h2>
+      <p class="description">Check the currently opened website for suspicious URL patterns.</p>
+
+      <div class="url-box">
+        <span class="link-icon">??</span>
+        <span id="currentUrl">Loading website URL...</span>
+      </div>
+
+      <button id="scanBtn">Scan Current Website</button>
+
+      <div class="manual-scanner">
+        <h3>Manual URL Scanner</h3>
+        <p class="description">Paste a URL without opening the website.</p>
+        <input
+          type="text"
+          id="manualUrl"
+          placeholder="https://example.com"
+          autocomplete="off"
+        >
+        <button id="manualScanBtn">Scan URL</button>
+      </div>
+
+      <p id="status" class="status">Ready to scan</p>
+    </section>
+
+    <section id="result" class="result hidden">
+      <div id="verdict" class="verdict">SAFE</div>
+
+      <div class="score-grid">
+        <div class="score-card">
+          <span>Risk Score</span>
+          <strong id="riskScore">0/99</strong>
+        </div>
+        <div class="score-card">
+          <span>Confidence</span>
+          <strong id="confidence">0%</strong>
+        </div>
+      </div>
+
+      <h3>Detection Reasons</h3>
+      <ul id="reasons"></ul>
+
+      <h3>Extracted Features</h3>
+      <div id="features" class="features"></div>
+    </section>
+
+    <footer>
+      <p>PhishGuard | Email & URL Threat Analysis</p>
+      <small>Educational security analysis. Not a guarantee of safety.</small>
+    </footer>
+  </div>
+
+  <script src="popup.js"></script>
+</body>
+</html>

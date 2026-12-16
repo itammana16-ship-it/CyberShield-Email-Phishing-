@@ -1,4 +1,4 @@
-
+﻿
 import React from 'react';
 import { User, ScanResult } from '../../types';
 import {
@@ -244,7 +244,7 @@ export const UserDashboard: React.FC<UserDashboardProps> = ({
           </div>
 
           <a
-            href="https://github.com/itammana16-ship-it/PhishGuard-Chrome-Extension/archive/refs/heads/main.zip"
+            href="/PhishGuard-Chrome-Extension.zip"
             className="py-2.5 px-4 rounded-xl bg-gradient-to-r from-cyan-600 to-blue-600 hover:from-cyan-500 hover:to-blue-500 text-white text-xs font-semibold shadow-lg transition-all flex items-center justify-center gap-2 shrink-0"
           >
             <Download className="w-4 h-4" />
@@ -390,3 +390,4 @@ export const UserDashboard: React.FC<UserDashboardProps> = ({
     </div>
   );
 };
+
